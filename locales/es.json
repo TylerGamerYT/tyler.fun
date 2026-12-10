@@ -196,4 +196,11 @@
   "settings.language_disclaimer": "Es posible que falten algunas traducciones. La página se recargará para aplicar los cambios. Es posible que las traducciones no funcionen de inmediato en todas las páginas del sitio web. No podemos garantizar que las traducciones estén actualizadas ni que sean 100 % precisas.",
   "settings.reset": "Restablecer todos los ajustes",
   "settings.reset_confirm": "¿Restablecer todos los ajustes de tyler.fun?"
+  "verify.title": "Verificar correo | tyler.fun",
+  "verify.heading": "Verifica tu correo",
+  "verify.confirming": "Confirmando tu dirección…",
+  "verify.continue": "Continuar",
+  "verify.invalid_link": "Este enlace de verificación no es válido.",
+  "verify.success": "¡Correo verificado! Tu insignia de Correo verificado ya está en tu perfil.",
+  "verify.request_new": "Puedes solicitar un nuevo enlace desde Ajustes."
 }
