@@ -37,6 +37,8 @@
   "search.placeholder": "Rechercher des jeux ou des utilisateurs...",
   "home.no_results": "Aucun jeu ni utilisateur trouvé pour cette recherche.",
   "search.no_results": "Aucun jeu ou utilisateur trouvé pour cette recherche.",
+  "socials.title": "Réseaux sociaux | tyler.fun",
+  "socials.avatar_alt": "Photo de profil de Tyler"
   "home.users_label": "👤 Utilisateurs",
   "users.label": "👤 Utilisateurs",
   "users.role.user_profile": "Profil utilisateur",
