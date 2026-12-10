@@ -160,13 +160,14 @@
 <script>
 (async () => {
   const $ = (id) => document.getElementById(id);
+  const localizePath = (path) => (window.i18n?.localizePath ? window.i18n.localizePath(path) : path);
   TF.initTurnstile($('cf-turnstile'));
   TF.setMsg($('msg'), TF.urlError(), 'error');
-  if (await TF.me()) { location.href = '/settings/'; return; }
+  if (await TF.me()) { location.href = localizePath('/settings/'); return; }
   async function submit() {
     const btn = $('submit'); btn.disabled = true; TF.setMsg($('msg'), '');
     const r = await TF.api('/auth/login', { method: 'POST', body: { identifier: $('identifier').value, password: $('password').value, turnstile: TF.turnstileToken() } });
-    if (r.ok) { location.href = '/u/' + encodeURIComponent(r.data.user.username); return; }
+    if (r.ok) { location.href = localizePath('/u/' + encodeURIComponent(r.data.user.username)); return; }
     TF.setMsg($('msg'), r.error.message, 'error'); TF.turnstileReset(); btn.disabled = false;
   }
   $('submit').addEventListener('click', submit);
