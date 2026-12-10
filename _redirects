@@ -1,3 +1,6 @@
+/fr                             /index.html                      200
+/fr/*                           /:splat                          200
+
 # General Path Aliases
 /home                           /index.html                     200
 
