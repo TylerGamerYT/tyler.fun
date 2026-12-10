@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title data-i18n="verify.title">Verify email | tyler.fun</title>
-...
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/auth.css">
 </head>
 <body>
 <canvas id="particles"></canvas>
@@ -26,11 +28,24 @@ const $ = (id) => document.getElementById(id);
 const token = new URLSearchParams(location.search).get('token');
 history.replaceState(null, '', location.pathname);
 (async () => {
-  if (!token) { $('sub').textContent = ''; TF.setMsg($('msg'), 'This verification link is invalid.', 'error'); return; }
+  if (window.i18n?.ready) await window.i18n.ready;
+  const t = (key, fallback) => (window.i18n ? window.i18n.t(key, fallback) : fallback);
+
+  if (!token) {
+    $('sub').textContent = '';
+    TF.setMsg($('msg'), t('verify.invalid_link', 'This verification link is invalid.'), 'error');
+    return;
+  }
+
   const r = await TF.api('/auth/verify-email', { method: 'POST', body: { token } });
   $('sub').textContent = '';
-  if (r.ok) { TF.setMsg($('msg'), 'Email verified! Your Email Verified badge is now on your profile.', 'ok'); $('next').style.display = 'flex'; }
-  else TF.setMsg($('msg'), r.error.message + ' You can request a new link from Settings.', 'error');
+  if (r.ok) {
+    TF.setMsg($('msg'), t('verify.success', 'Email verified! Your Email Verified badge is now on your profile.'), 'ok');
+    $('next').style.display = 'flex';
+  } else {
+    const requestNew = t('verify.request_new', 'You can request a new link from Settings.');
+    TF.setMsg($('msg'), `${r.error.message} ${requestNew}`.trim(), 'error');
+  }
 })();
 </script>
 </body>
