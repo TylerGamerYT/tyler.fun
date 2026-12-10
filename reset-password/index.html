@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title data-i18n="reset.title">Choose a new password | tyler.fun</title>
-...
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/auth.css">
 </head>
 <body>
 <canvas id="particles"></canvas>
@@ -30,11 +32,20 @@
 const $ = (id) => document.getElementById(id);
 const token = new URLSearchParams(location.search).get('token');
 history.replaceState(null, '', location.pathname);            // keep the token out of the address bar / history
-if (!token) TF.setMsg($('msg'), 'This reset link is invalid.', 'error');
+const t = (key, fallback) => (window.i18n ? window.i18n.t(key, fallback) : fallback);
+const localizePath = (path) => (window.i18n?.localizePath ? window.i18n.localizePath(path) : path);
+(async () => {
+  if (window.i18n?.ready) await window.i18n.ready;
+  if (!token) TF.setMsg($('msg'), t('reset.invalid_link', 'This reset link is invalid.'), 'error');
+})();
 $('submit').addEventListener('click', async () => {
   const btn = $('submit'); btn.disabled = true; TF.setMsg($('msg'), '');
   const r = await TF.api('/auth/reset-password', { method: 'POST', body: { token, password: $('password').value } });
-  if (r.ok) { TF.setMsg($('msg'), 'Password updated. Redirecting to log in…', 'ok'); setTimeout(() => (location.href = '/login/'), 1500); return; }
+  if (r.ok) {
+    TF.setMsg($('msg'), t('reset.success', 'Password updated. Redirecting to log in…'), 'ok');
+    setTimeout(() => { location.href = localizePath('/login/'); }, 1500);
+    return;
+  }
   TF.setMsg($('msg'), r.error.message, 'error'); btn.disabled = false;
 });
 </script>
