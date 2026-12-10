@@ -196,4 +196,11 @@
   "settings.language_disclaimer": "Certaines traductions peuvent être manquantes. La page sera rechargée pour appliquer les modifications. Les traductions peuvent ne pas fonctionner immédiatement sur toutes les pages du site. Nous ne pouvons pas garantir que les traductions soient à jour ni exactes à 100 %.",
   "settings.reset": "Réinitialiser tous les paramètres",
   "settings.reset_confirm": "Réinitialiser tous les paramètres de tyler.fun ?"
+  "verify.title": "Vérifier l'e-mail | tyler.fun",
+  "verify.heading": "Vérifiez votre e-mail",
+  "verify.confirming": "Confirmation de votre adresse…",
+  "verify.continue": "Continuer",
+  "verify.invalid_link": "Ce lien de vérification est invalide.",
+  "verify.success": "E-mail vérifié ! Votre badge E-mail vérifié est maintenant sur votre profil.",
+  "verify.request_new": "Vous pouvez demander un nouveau lien dans les Paramètres."
 }
