@@ -1,5 +1,4 @@
-<script>
-  if (window.location.search.includes("preview")) {
+if (window.location.search.includes("preview")) {
     document.getElementById("gamesSection").classList.add("visible");
   }
 
@@ -39,4 +38,4 @@
       sec.style.opacity = anyVisible ? "1" : "0.3";
     });
   }
-</script>
+
