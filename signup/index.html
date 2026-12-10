@@ -142,4 +142,45 @@
 
     <p class="terms">
         <span data-i18n="signup.terms_before">By signing up you agree to the</span>
-        <a href="/terms-of-service/" data-i18n="signup.terms_link
+        <a href="/terms-of-service/" data-i18n="signup.terms_link">Terms of Service</a>
+        <span data-i18n="signup.terms_and">and</span>
+        <a href="/privacy-policy/" data-i18n="signup.privacy_link">Privacy Policy</a>.
+    </p>
+
+    <div class="notice">
+        <span data-i18n="signup.tip_label">Tip:</span>
+        <span data-i18n="signup.tip">signing up with GitHub gives you the Email Verified badge automatically when your GitHub email is verified.</span>
+    </div>
+</div>
+
+<script src="/assets/js/stars.js"></script>
+<script src="/assets/js/config.js"></script>
+<script src="/assets/js/auth.js"></script>
+<script src="/assets/js/i18n.js"></script>
+
+<script>
+// Dynamic Placeholder Cycling
+const usernames = ["coolperson123", "tyler_fan_99", "shadow_coder", "pixel_wizard", "neo_matrix", "fish_programmer"];
+let index = 0;
+const usernameInput = document.getElementById('username-input');
+
+setInterval(() => {
+    index = (index + 1) % usernames.length;
+    usernameInput.placeholder = usernames[index];
+}, 5000);
+</script>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  TF.initTurnstile($('cf-turnstile'));
+  TF.setMsg($('msg'), TF.urlError(), 'error');
+  $('submit').addEventListener('click', async () => {
+    const btn = $('submit'); btn.disabled = true; TF.setMsg($('msg'), '');
+    const r = await TF.api('/auth/register', { method: 'POST', body: { username: $('username-input').value.trim(), email: $('email').value.trim(), password: $('password').value, turnstile: TF.turnstileToken() } });
+    if (r.ok) { TF.setMsg($('msg'), r.data.message, 'ok'); return; }
+    TF.setMsg($('msg'), r.error.message, 'error'); TF.turnstileReset(); btn.disabled = false;
+  });
+})();
+</script>
+</body>
+</html>
