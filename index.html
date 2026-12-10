@@ -52,27 +52,26 @@
       </div>
     </div>
   
-    <!-- SEARCH -->
+<!-- SEARCH -->
     <div class="search-wrap" id="searchWrap">
       <input
         type="text"
         class="search-input"
         id="searchInput"
         placeholder="Search games or users..."
+        data-i18n-placeholder="search.placeholder"
         oninput="filterGamesAndUsers(this.value)"
       />
       <span class="search-icon">⌕</span>
     </div>
 
-    <div class="no-results" id="noResults">
+    <div class="no-results" id="noResults" data-i18n="search.no_results">
       No games or users found for that search.
-
-
     </div>
 
     <!-- USERS SECTION (SEARCH ONLY) -->
     <div class="games-section" id="usersSection" style="display: none;">
-      <div class="games-label">👤 Users</div>
+      <div class="games-label"><span data-i18n="users.label">Users</span></div>
       <div class="games-grid" id="usersGrid">
         <a href="/users/Aaban/" class="game-card user-card">
           <div class="user-avatar-circle">⚡</div>
@@ -82,7 +81,7 @@
               <img src="assets/icons/member-badge.png" class="badge-icon" alt="Member" />
             </div>
           </div>
-          <div class="game-desc">User Profile</div>
+          <div class="game-desc" data-i18n="users.role.user_profile">User Profile</div>
         </a>
 
         <a href="/users/Admin/" class="game-card user-card">
@@ -95,7 +94,7 @@
               <img src="assets/icons/verified-badge.png" class="badge-icon" alt="Verified" />
             </div>
           </div>
-          <div class="game-desc">Official tyler.fun admin account. Big updates and important announcements only.</div>
+          <div class="game-desc" data-i18n="users.bio.admin">Official tyler.fun admin account. Big updates and important announcements only.</div>
         </a>
 
         <a href="/users/Ban/" class="game-card user-card">
@@ -107,7 +106,7 @@
               <img src="assets/icons/member-badge.png" class="badge-icon" alt="Member" />
             </div>
           </div>
-          <div class="game-desc">User Profile</div>
+          <div class="game-desc" data-i18n="users.role.user_profile">User Profile</div>
         </a>
 
         <a href="/users/Fish/" class="game-card user-card">
@@ -121,7 +120,7 @@
               <img src="assets/icons/member-badge.png" class="badge-icon" alt="Member" />
             </div>
           </div>
-          <div class="game-desc">Staff Member</div>
+          <div class="game-desc" data-i18n="users.role.staff">Staff Member</div>
         </a>
 
         <a href="/users/Guest/" class="game-card user-card">
@@ -129,7 +128,7 @@
           <div class="user-title-row">
             <div class="game-title">Guest</div>
           </div>
-          <div class="game-desc">Guest Profile</div>
+          <div class="game-desc" data-i18n="users.role.guest">Guest Profile</div>
         </a>
 
         <a href="/users/Support/" class="game-card user-card">
@@ -141,10 +140,10 @@
               <img src="assets/icons/verified-badge.png" class="badge-icon" alt="Verified" />
             </div>
           </div>
-          <div class="game-desc">Support Account</div>
+          <div class="game-desc" data-i18n="users.role.support">Support Account</div>
         </a>
-
-        <a href="/users/Tyler/" class="game-card user-card">
+        
+       <a href="/users/Tyler/" class="game-card user-card">
           <div class="user-avatar-circle">
             <img src="assets/icons/tylerpfp.png" alt="Tyler" />
           </div>
@@ -159,7 +158,7 @@
               <img src="assets/icons/member-badge.png" class="badge-icon" alt="Member" />
             </div>
           </div>
-          <div class="game-desc">Made tyler.fun. Building weird, fun, and interactive web experiments inspired by neal.fun. Probably procrastinating on the next game right now.</div>
+          <div class="game-desc" data-i18n="users.bio.tyler">Made tyler.fun. Building weird, fun, and interactive web experiments inspired by neal.fun. Probably procrastinating on the next game right now.</div>
         </a>
 
         <a href="/users/angle/" class="game-card user-card">
@@ -170,7 +169,7 @@
               <img src="assets/icons/member-badge.png" class="badge-icon" alt="Member" />
             </div>
           </div>
-          <div class="game-desc">User Profile</div>
+          <div class="game-desc" data-i18n="users.role.user_profile">User Profile</div>
         </a>
 
         <a href="/users/staff/" class="game-card user-card">
@@ -182,7 +181,7 @@
               <img src="assets/icons/verified-badge.png" class="badge-icon" alt="Verified" />
             </div>
           </div>
-          <div class="game-desc">tyler.fun staff • Helping with general questions and keeping things smooth.</div>
+          <div class="game-desc" data-i18n="users.bio.staff">tyler.fun staff • Helping with general questions and keeping things smooth.</div>
         </a>
 
         <a href="/users/tawsif/" class="game-card user-card">
@@ -194,13 +193,11 @@
               <img src="assets/icons/member-badge.png" class="badge-icon" alt="Member" />
             </div>
           </div>
-          <div class="game-desc">User Profile</div>
-
+          <div class="game-desc" data-i18n="users.role.user_profile">User Profile</div>
         </a>
 
         <a href="/users/tyler.fun/" class="game-card user-card">
           <div class="user-avatar-circle">t.fun</div>
-
           <div class="user-title-row">
             <div class="game-title">tyler.fun</div>
             <div class="user-badge-icons">
@@ -208,181 +205,178 @@
               <img src="assets/icons/verified-badge.png" class="badge-icon" alt="Verified" />
             </div>
           </div>
-          <div class="game-desc">The official tyler.fun account. A collection of weird, fun, and interactive web experiments. Built by Tyler, tested by the crew. More games always coming.</div>
-
+          <div class="game-desc" data-i18n="users.bio.official">The official tyler.fun account. A collection of weird, fun, and interactive web experiments. Built by Tyler, tested by the crew. More games always coming.</div>
         </a>
 
         <a href="/users/yoiashley/" class="game-card user-card">
           <div class="user-avatar-circle">✨</div>
-
           <div class="user-title-row">
             <div class="game-title">Ashley</div>
           </div>
-          <div class="game-desc">User Profile</div>
-
+          <div class="game-desc" data-i18n="users.role.user_profile">User Profile</div>
         </a>
       </div>
     </div>
-    
-<!-- PUBLIC GAMES -->
+
+    <!-- PUBLIC GAMES -->
     <div class="games-section" id="publicGames">
-      <div class="games-label">🎮 Games</div>
+      <div class="games-label"><span data-i18n="games.label">Games</span></div>
       <div class="games-grid">
         <a href="games/roast-clicker/" class="game-card">
           <div class="game-emoji">🔥</div>
-          <div class="game-title">Roast Clicker</div>
-          <div class="game-desc">Click a button. Get roasted. Keep clicking. Get destroyed.</div>
-          <span class="game-badge public">Public</span>
+          <div class="game-title" data-i18n="games.roast_clicker.title">Roast Clicker</div>
+          <div class="game-desc" data-i18n="games.roast_clicker.desc">Click a button. Get roasted. Keep clicking. Get destroyed.</div>
+          <span class="game-badge public" data-i18n="badge.public">Public</span>
         </a>
 
         <a href="games/impossible-button/" class="game-card">
           <div class="game-emoji">🏃</div>
-          <div class="game-title">Impossible Button</div>
-          <div class="game-desc">A button that refuses to be clicked. It runs. Forever.</div>
-          <span class="game-badge public">Public</span>
+          <div class="game-title" data-i18n="games.impossible_button.title">Impossible Button</div>
+          <div class="game-desc" data-i18n="games.impossible_button.desc">A button that refuses to be clicked. It runs. Forever.</div>
+          <span class="game-badge public" data-i18n="badge.public">Public</span>
         </a>
 
         <a href="games/hold-the-key/" class="game-card">
           <div class="game-emoji">⌨️</div>
-          <div class="game-title">Hold the Key</div>
-          <div class="game-desc">Hold spacebar as long as you can. Global leaderboard. No excuses.</div>
-          <span class="game-badge public">Public</span>
+          <div class="game-title" data-i18n="games.hold_the_key.title">Hold the Key</div>
+          <div class="game-desc" data-i18n="games.hold_the_key.desc">Hold spacebar as long as you can. Global leaderboard. No excuses.</div>
+          <span class="game-badge public" data-i18n="badge.public">Public</span>
         </a>
 
         <a href="games/useless-machine/" class="game-card">
           <div class="game-emoji">🔘</div>
-          <div class="game-title">Useless Machine</div>
-          <div class="game-desc">Turn it on. It turns itself off. There is no point. That's the point.</div>
-          <span class="game-badge public">Public</span>
+          <div class="game-title" data-i18n="games.useless_machine.title">Useless Machine</div>
+          <div class="game-desc" data-i18n="games.useless_machine.desc">Turn it on. It turns itself off. There is no point. That's the point.</div>
+          <span class="game-badge public" data-i18n="badge.public">Public</span>
         </a>
 
         <a href="games/scroll-to-win/" class="game-card">
           <div class="game-emoji">📜</div>
-          <div class="game-title">Scroll to Win</div>
-          <div class="game-desc">Scroll up to fill the bar. It drains the moment you stop. Pure evil.</div>
-          <span class="game-badge public">Public</span>
+          <div class="game-title" data-i18n="games.scroll_to_win.title">Scroll to Win</div>
+          <div class="game-desc" data-i18n="games.scroll_to_win.desc">Scroll up to fill the bar. It drains the moment you stop. Pure evil.</div>
+          <span class="game-badge public" data-i18n="badge.public">Public</span>
         </a>
 
         <a href="games/word-scramble/" class="game-card">
           <div class="game-emoji">🔤</div>
-          <div class="game-title">Word Scramble</div>
-          <div class="game-desc">Unscramble the word before the timer hits zero. 40+ words across 6 categories.</div>
-          <span class="game-badge public">Public</span>
+          <div class="game-title" data-i18n="games.word_scramble.title">Word Scramble</div>
+          <div class="game-desc" data-i18n="games.word_scramble.desc">Unscramble the word before the timer hits zero. 40+ words across 6 categories.</div>
+          <span class="game-badge public" data-i18n="badge.public">Public</span>
         </a>
 
         <a href="games/reaction-time/" class="game-card">
           <div class="game-emoji">⚡</div>
-          <div class="game-title">Reaction Time</div>
-          <div class="game-desc">Click when the circle turns green. How fast are your reflexes?</div>
-          <span class="game-badge public">Public</span>
+          <div class="game-title" data-i18n="games.reaction_time.title">Reaction Time</div>
+          <div class="game-desc" data-i18n="games.reaction_time.desc">Click when the circle turns green. How fast are your reflexes?</div>
+          <span class="game-badge public" data-i18n="badge.public">Public</span>
         </a>
 
         <a href="games/higher-or-lower/" class="game-card">
           <div class="game-emoji">🔢</div>
-          <div class="game-title">Higher or Lower</div>
-          <div class="game-desc">Will the next number be higher or lower? Easy to learn, hard to master.</div>
-          <span class="game-badge public">Public</span>
+          <div class="game-title" data-i18n="games.higher_or_lower.title">Higher or Lower</div>
+          <div class="game-desc" data-i18n="games.higher_or_lower.desc">Will the next number be higher or lower? Easy to learn, hard to master.</div>
+          <span class="game-badge public" data-i18n="badge.public">Public</span>
         </a>
 
         <a href="games/floor-is-lava/" class="game-card">
           <div class="game-emoji">🌋</div>
-          <div class="game-title">The Floor is Lava</div>
-          <div class="game-desc">Keep your cursor off the floor. The lava rises over time. Good luck.</div>
-          <span class="game-badge public">Public</span>
+          <div class="game-title" data-i18n="games.floor_is_lava.title">The Floor is Lava</div>
+          <div class="game-desc" data-i18n="games.floor_is_lava.desc">Keep your cursor off the floor. The lava rises over time. Good luck.</div>
+          <span class="game-badge public" data-i18n="badge.public">Public</span>
         </a>
 
         <a href="games/type-fast/" class="game-card">
           <div class="game-emoji">⌨️</div>
-          <div class="game-title">Type Fast</div>
-          <div class="game-desc">Type as fast as you can. There's a twist at the end based on your WPM.</div>
-          <span class="game-badge public">Public</span>
+          <div class="game-title" data-i18n="games.type_fast.title">Type Fast</div>
+          <div class="game-desc" data-i18n="games.type_fast.desc">Type as fast as you can. There's a twist at the end based on your WPM.</div>
+          <span class="game-badge public" data-i18n="badge.public">Public</span>
         </a>
 
         <a href="games/cursed-breakout/" class="game-card">
           <div class="game-emoji">🧱</div>
-          <div class="game-title">Cursed Breakout</div>
-          <div class="game-desc">Classic brick breaker — but bricks dodge, split, and make the ball faster.</div>
-          <span class="game-badge public">Public</span>
+          <div class="game-title" data-i18n="games.cursed_breakout.title">Cursed Breakout</div>
+          <div class="game-desc" data-i18n="games.cursed_breakout.desc">Classic brick breaker — but bricks dodge, split, and make the ball faster.</div>
+          <span class="game-badge public" data-i18n="badge.public">Public</span>
         </a>
 
-        <a href="games/dont-press/" class="game-card">
+    <a href="games/dont-press/" class="game-card">
           <div class="game-emoji">🔴</div>
-          <div class="game-title">Don't Press It</div>
-          <div class="game-desc">There is a red button. You should not press it. You will press it.</div>
-          <span class="game-badge public">Public</span>
+          <div class="game-title" data-i18n="games.dont_press.title">Don't Press It</div>
+          <div class="game-desc" data-i18n="games.dont_press.desc">There is a red button. You should not press it. You will press it.</div>
+          <span class="game-badge public" data-i18n="badge.public">Public</span>
         </a>
 
         <a href="games/memory-grid/" class="game-card">
           <div class="game-emoji">🧩</div>
-          <div class="game-title">Memory Grid</div>
-          <div class="game-desc">Memorise which tiles lit up. Recreate the pattern. Get it wrong and it's over.</div>
-          <span class="game-badge new-game">New</span>
+          <div class="game-title" data-i18n="games.memory_grid.title">Memory Grid</div>
+          <div class="game-desc" data-i18n="games.memory_grid.desc">Memorise which tiles lit up. Recreate the pattern. Get it wrong and it's over.</div>
+          <span class="game-badge new-game" data-i18n="badge.new">New</span>
         </a>
 
         <a href="games/number-memory/" class="game-card">
           <div class="game-emoji">🔢</div>
-          <div class="game-title">Number Memory</div>
-          <div class="game-desc">Remember an increasingly long sequence of numbers before it disappears.</div>
-          <span class="game-badge new-game">New</span>
+          <div class="game-title" data-i18n="games.number_memory.title">Number Memory</div>
+          <div class="game-desc" data-i18n="games.number_memory.desc">Remember an increasingly long sequence of numbers before it disappears.</div>
+          <span class="game-badge new-game" data-i18n="badge.new">New</span>
         </a>
 
         <a href="games/rps-ai/" class="game-card">
           <div class="game-emoji">🤖</div>
-          <div class="game-title">RPS vs AI</div>
-          <div class="game-desc">Rock paper scissors against an AI that studies your patterns and adapts.</div>
-          <span class="game-badge new-game">New</span>
+          <div class="game-title" data-i18n="games.rps_ai.title">RPS vs AI</div>
+          <div class="game-desc" data-i18n="games.rps_ai.desc">Rock paper scissors against an AI that studies your patterns and adapts.</div>
+          <span class="game-badge new-game" data-i18n="badge.new">New</span>
         </a>
 
         <a href="games/whack-a-mole/" class="game-card">
           <div class="game-emoji">🐭</div>
-          <div class="game-title">Whack-a-Mole</div>
-          <div class="game-desc">Whack the moles before they disappear. Miss and they roast you.</div>
-          <span class="game-badge new-game">New</span>
+          <div class="game-title" data-i18n="games.whack_a_mole.title">Whack-a-Mole</div>
+          <div class="game-desc" data-i18n="games.whack_a_mole.desc">Whack the moles before they disappear. Miss and they roast you.</div>
+          <span class="game-badge new-game" data-i18n="badge.new">New</span>
         </a>
 
         <a href="games/runaway-snake/" class="game-card">
           <div class="game-emoji">🐍</div>
-          <div class="game-title">Runaway Snake</div>
-          <div class="game-desc">Classic snake — except the food runs away from you. Good luck.</div>
-          <span class="game-badge new-game">New</span>
+          <div class="game-title" data-i18n="games.runaway_snake.title">Runaway Snake</div>
+          <div class="game-desc" data-i18n="games.runaway_snake.desc">Classic snake — except the food runs away from you. Good luck.</div>
+          <span class="game-badge new-game" data-i18n="badge.new">New</span>
         </a>
 
         <a href="games/gravity-flip/" class="game-card">
           <div class="game-emoji">🔄</div>
-          <div class="game-title">Gravity Flip</div>
-          <div class="game-desc">Flip gravity to dodge obstacles. It gets faster. You will die a lot.</div>
-          <span class="game-badge new-game">New</span>
+          <div class="game-title" data-i18n="games.gravity_flip.title">Gravity Flip</div>
+          <div class="game-desc" data-i18n="games.gravity_flip.desc">Flip gravity to dodge obstacles. It gets faster. You will die a lot.</div>
+          <span class="game-badge new-game" data-i18n="badge.new">New</span>
         </a>
 
         <a href="games/cursed-clicker/" class="game-card">
           <div class="game-emoji">🍪</div>
-          <div class="game-title">Cursed Clicker</div>
-          <div class="game-desc">Cookie clicker — but every upgrade makes something progressively worse.</div>
-          <span class="game-badge new-game">New</span>
+          <div class="game-title" data-i18n="games.cursed_clicker.title">Cursed Clicker</div>
+          <div class="game-desc" data-i18n="games.cursed_clicker.desc">Cookie clicker — but every upgrade makes something progressively worse.</div>
+          <span class="game-badge new-game" data-i18n="badge.new">New</span>
         </a>
 
         <a href="games/dodge-dots/" class="game-card">
           <div class="game-emoji">🔵</div>
-          <div class="game-title">Dodge the Dots</div>
-          <div class="game-desc">Move your cursor to survive. Red circles close in. They get faster.</div>
-          <span class="game-badge new-game">New</span>
+          <div class="game-title" data-i18n="games.dodge_dots.title">Dodge the Dots</div>
+          <div class="game-desc" data-i18n="games.dodge_dots.desc">Move your cursor to survive. Red circles close in. They get faster.</div>
+          <span class="game-badge new-game" data-i18n="badge.new">New</span>
         </a>
 
         <a href="games/evil-simon/" class="game-card">
           <div class="game-emoji">😈</div>
-          <div class="game-title">Evil Simon</div>
-          <div class="game-desc">Repeat the colour pattern. Simon cheats. Buttons swap. Colours switch.</div>
-          <span class="game-badge new-game">New</span>
+          <div class="game-title" data-i18n="games.evil_simon.title">Evil Simon</div>
+          <div class="game-desc" data-i18n="games.evil_simon.desc">Repeat the colour pattern. Simon cheats. Buttons swap. Colours switch.</div>
+          <span class="game-badge new-game" data-i18n="badge.new">New</span>
         </a>
 
         <a href="games/spin-wheel/" class="game-card">
           <div class="game-emoji">🎰</div>
-          <div class="game-title">Spin the Wheel</div>
-          <div class="game-desc">Every spin has a consequence. Confetti, screen flips, grandmas. Spin responsibly.</div>
-          <span class="game-badge new-game">New</span>
+          <div class="game-title" data-i18n="games.spin_wheel.title">Spin the Wheel</div>
+          <div class="game-desc" data-i18n="games.spin_wheel.desc">Every spin has a consequence. Confetti, screen flips, grandmas. Spin responsibly.</div>
+          <span class="game-badge new-game" data-i18n="badge.new">New</span>
         </a>
 
-<a href="games/guess-colour/" class="game-card">
+        <a href="games/guess-colour/" class="game-card">
           <div class="game-emoji">🎨</div>
           <div class="game-title" data-i18n="games.guess_colour.title">Guess the Colour</div>
           <div class="game-desc" data-i18n="games.guess_colour.desc">Which hex code matches the swatch? Easy mode or brutal hard mode.</div>
