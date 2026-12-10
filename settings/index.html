@@ -3,77 +3,78 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Settings | tyler.fun</title>
+    <title data-i18n="settings.title">Settings | tyler.fun</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 
     <script src="/assets/js/settings.js" defer></script>
+    <script src="/assets/js/i18n.js" defer></script>
 
     <link rel="stylesheet" href="/assets/css/settings.css">
 </head>
 <body>
 
 <div class="container">
-    <a href="/" class="back">← Back to tyler.fun</a>
+    <a href="/" class="back" data-i18n="nav.back">← Back to tyler.fun</a>
 
-    <h1>Settings</h1>
-    <p class="subtitle">Customize your tyler.fun client experience.</p>
+    <h1 data-i18n="settings.heading">Settings</h1>
+    <p class="subtitle" data-i18n="settings.subtitle">Customize your tyler.fun client experience.</p>
 
     <div class="notice-box">
         <span>⚠️</span>
-        <span>PLEASE NOTE: WHEN YOU MAKE AN ACCOUNT, THESE SETTINGS WON'T SAVE OFFICIALLY. THIS IS JUST CUSTOM FOR PREVIEW.</span>
+        <span data-i18n="settings.notice">PLEASE NOTE: WHEN YOU MAKE AN ACCOUNT, THESE SETTINGS WON'T SAVE OFFICIALLY. THIS IS JUST CUSTOM FOR PREVIEW.</span>
     </div>
 
     <div class="section">
-        <div class="section-title">Profile Identity</div>
+        <div class="section-title" data-i18n="settings.section_identity">Profile Identity</div>
 
         <div class="panel">
             <div class="setting">
                 <div>
-                    <div class="setting-name">Display Name</div>
-                    <div class="setting-description">Your visible profile name.</div>
+                    <div class="setting-name" data-i18n="settings.display_name">Display Name</div>
+                    <div class="setting-description" data-i18n="settings.display_name_desc">Your visible profile name.</div>
                 </div>
 
-                <input type="text" id="displayNameInput" placeholder="Guest" />
+                <input type="text" id="displayNameInput" placeholder="Guest" data-i18n-placeholder="auth.guest" />
             </div>
 
             <div class="setting">
                 <div>
-                    <div class="setting-name">Username</div>
-                    <div class="setting-description">Your account handle.</div>
+                    <div class="setting-name" data-i18n="settings.username">Username</div>
+                    <div class="setting-description" data-i18n="settings.username_desc">Your account handle.</div>
                 </div>
 
                 <div class="input-group">
-                    <input type="text" id="usernameInput" placeholder="Guest" />
-                    <span class="error-text" id="usernameError">This username is reserved.</span>
+                    <input type="text" id="usernameInput" placeholder="Guest" data-i18n-placeholder="auth.guest" />
+                    <span class="error-text" id="usernameError" data-i18n="settings.username_error">This username is reserved.</span>
                 </div>
             </div>
 
             <div class="setting">
                 <div>
-                    <div class="setting-name">Bio</div>
-                    <div class="setting-description">Short description displayed on your profile.</div>
+                    <div class="setting-name" data-i18n="settings.bio">Bio</div>
+                    <div class="setting-description" data-i18n="settings.bio_desc">Short description displayed on your profile.</div>
                 </div>
 
-                <textarea id="bioInput" placeholder="Tell us about yourself..."></textarea>
+                <textarea id="bioInput" placeholder="Tell us about yourself..." data-i18n-placeholder="settings.bio_placeholder"></textarea>
             </div>
         </div>
     </div>
 
     <div class="section">
-        <div class="section-title">Profile Media</div>
+        <div class="section-title" data-i18n="settings.section_media">Profile Media</div>
 
         <div class="panel">
             <div class="setting">
                 <div>
-                    <div class="setting-name">Avatar Image</div>
-                    <div class="setting-description">Click or drag a photo to set your PFP.</div>
+                    <div class="setting-name" data-i18n="settings.avatar">Avatar Image</div>
+                    <div class="setting-description" data-i18n="settings.avatar_desc">Click or drag a photo to set your PFP.</div>
                 </div>
 
                 <div class="drop-zone" id="avatarDropZone">
                     <span class="drop-zone-text" id="avatarDropText">
-                        Drag image or <strong>click to upload</strong>
+                        <span data-i18n="settings.drag_image">Drag image or</span> <strong data-i18n="settings.click_upload">click to upload</strong>
                     </span>
 
                     <input type="file" id="avatarFileInput" accept="image/*" />
@@ -82,13 +83,13 @@
 
             <div class="setting">
                 <div>
-                    <div class="setting-name">Banner Image</div>
-                    <div class="setting-description">Click or drag a photo to set your Banner.</div>
+                    <div class="setting-name" data-i18n="settings.banner">Banner Image</div>
+                    <div class="setting-description" data-i18n="settings.banner_desc">Click or drag a photo to set your Banner.</div>
                 </div>
 
                 <div class="drop-zone" id="bannerDropZone">
                     <span class="drop-zone-text" id="bannerDropText">
-                        Drag image or <strong>click to upload</strong>
+                        <span data-i18n="settings.drag_image">Drag image or</span> <strong data-i18n="settings.click_upload">click to upload</strong>
                     </span>
 
                     <input type="file" id="bannerFileInput" accept="image/*" />
@@ -98,7 +99,7 @@
     </div>
 
     <div class="section">
-        <div class="section-title">Badges</div>
+        <div class="section-title" data-i18n="settings.section_badges">Badges</div>
 
         <div class="panel">
 
@@ -107,8 +108,8 @@
                     <img src="/assets/icons/tylerpfp.png" class="badge-preview" alt="Tyler Badge" />
 
                     <div>
-                        <div class="setting-name">Tyler Badge</div>
-                        <div class="setting-description">Display Tyler profile badge.</div>
+                        <div class="setting-name" data-i18n="settings.badge_tyler">Tyler Badge</div>
+                        <div class="setting-description" data-i18n="settings.badge_tyler_desc">Display Tyler profile badge.</div>
                     </div>
                 </div>
 
@@ -123,8 +124,8 @@
                     <img src="/assets/icons/fish-badge.png" class="badge-preview" alt="Fish Badge" />
 
                     <div>
-                        <div class="setting-name">Fish Badge</div>
-                        <div class="setting-description">Display fish icon badge.</div>
+                        <div class="setting-name" data-i18n="settings.badge_fish">Fish Badge</div>
+                        <div class="setting-description" data-i18n="settings.badge_fish_desc">Display fish icon badge.</div>
                     </div>
                 </div>
 
@@ -139,8 +140,8 @@
                     <img src="/assets/icons/tawsif-badge.png" class="badge-preview" alt="Tawsif Badge" />
 
                     <div>
-                        <div class="setting-name">Tawsif Badge</div>
-                        <div class="setting-description">Display Tawsif custom badge.</div>
+                        <div class="setting-name" data-i18n="settings.badge_tawsif">Tawsif Badge</div>
+                        <div class="setting-description" data-i18n="settings.badge_tawsif_desc">Display Tawsif custom badge.</div>
                     </div>
                 </div>
 
@@ -155,9 +156,9 @@
                     <img src="/assets/icons/admin-badge.png" class="badge-preview" alt="Admin Badge" />
 
                     <div>
-                        <div class="setting-name">Admin Badge</div>
-                        <div class="setting-description">Display administrator badge on profile.</div>
-                        <div class="perm-warning">
+                        <div class="setting-name" data-i18n="settings.badge_admin">Admin Badge</div>
+                        <div class="setting-description" data-i18n="settings.badge_admin_desc">Display administrator badge on profile.</div>
+                        <div class="perm-warning" data-i18n="settings.badge_perm_warning">
                             Warning: This does not grant you staff perms or admin perms.
                         </div>
                     </div>
@@ -174,9 +175,9 @@
                     <img src="/assets/icons/staff-badge.png" class="badge-preview" alt="Staff Badge" />
 
                     <div>
-                        <div class="setting-name">Staff Badge</div>
-                        <div class="setting-description">Display staff badge on profile.</div>
-                        <div class="perm-warning">
+                        <div class="setting-name" data-i18n="settings.badge_staff">Staff Badge</div>
+                        <div class="setting-description" data-i18n="settings.badge_staff_desc">Display staff badge on profile.</div>
+                        <div class="perm-warning" data-i18n="settings.badge_perm_warning">
                             Warning: This does not grant you staff perms or admin perms.
                         </div>
                     </div>
@@ -193,8 +194,8 @@
                     <img src="/assets/icons/verified-badge.png" class="badge-preview" alt="Verified Badge" />
 
                     <div>
-                        <div class="setting-name">Verified Badge</div>
-                        <div class="setting-description">Show verified badge and popover details.</div>
+                        <div class="setting-name" data-i18n="settings.badge_verified">Verified Badge</div>
+                        <div class="setting-description" data-i18n="settings.badge_verified_desc">Show verified badge and popover details.</div>
                     </div>
                 </div>
 
@@ -209,8 +210,8 @@
                     <img src="/assets/icons/email-verified-badge.png" class="badge-preview" alt="Email Verified Badge" />
 
                     <div>
-                        <div class="setting-name">Email Verified Badge</div>
-                        <div class="setting-description">Display email verification icon.</div>
+                        <div class="setting-name" data-i18n="settings.badge_email">Email Verified Badge</div>
+                        <div class="setting-description" data-i18n="settings.badge_email_desc">Display email verification icon.</div>
                     </div>
                 </div>
 
@@ -225,8 +226,8 @@
                     <img src="/assets/icons/member-badge.png" class="badge-preview" alt="Member Badge" />
 
                     <div>
-                        <div class="setting-name">Member Badge</div>
-                        <div class="setting-description">Show standard member status on profile.</div>
+                        <div class="setting-name" data-i18n="settings.badge_member">Member Badge</div>
+                        <div class="setting-description" data-i18n="settings.badge_member_desc">Show standard member status on profile.</div>
                     </div>
                 </div>
 
@@ -241,8 +242,8 @@
                     <img src="/assets/icons/banned-badge.png" class="badge-preview" alt="Banned Badge" />
 
                     <div>
-                        <div class="setting-name">Banned Badge</div>
-                        <div class="setting-description">Display banned status badge.</div>
+                        <div class="setting-name" data-i18n="settings.badge_banned">Banned Badge</div>
+                        <div class="setting-description" data-i18n="settings.badge_banned_desc">Display banned status badge.</div>
                     </div>
                 </div>
 
@@ -256,25 +257,25 @@
     </div>
 
     <div class="section">
-        <div class="section-title">Appearance</div>
+        <div class="section-title" data-i18n="settings.section_appearance">Appearance</div>
 
         <div class="panel">
             <div class="setting">
                 <div>
-                    <div class="setting-name">Theme</div>
-                    <div class="setting-description">Choose how tyler.fun looks.</div>
+                    <div class="setting-name" data-i18n="settings.theme">Theme</div>
+                    <div class="setting-description" data-i18n="settings.theme_desc">Choose how tyler.fun looks.</div>
                 </div>
 
                 <select id="theme">
-                    <option value="dark">Dark</option>
-                    <option value="light">Light</option>
+                    <option value="dark" data-i18n="settings.theme_dark">Dark</option>
+                    <option value="light" data-i18n="settings.theme_light">Light</option>
                 </select>
             </div>
 
             <div class="setting">
                 <div>
-                    <div class="setting-name">Accent colour</div>
-                    <div class="setting-description">Change the main highlight colour.</div>
+                    <div class="setting-name" data-i18n="settings.accent">Accent colour</div>
+                    <div class="setting-description" data-i18n="settings.accent_desc">Change the main highlight colour.</div>
                 </div>
 
                 <div class="accent-options">
@@ -293,8 +294,8 @@
 
             <div class="setting">
                 <div>
-                    <div class="setting-name">Animations</div>
-                    <div class="setting-description">Enable interface animations.</div>
+                    <div class="setting-name" data-i18n="settings.animations">Animations</div>
+                    <div class="setting-description" data-i18n="settings.animations_desc">Enable interface animations.</div>
                 </div>
 
                 <label class="toggle">
@@ -305,11 +306,14 @@
         </div>
     </div>
 
-    <button class="danger" id="reset">Reset all settings</button>
+    <button class="danger" id="reset" data-i18n="settings.reset">Reset all settings</button>
 </div>
 
 <script>
-    document.addEventListener("DOMContentLoaded", () => {
+    document.addEventListener("DOMContentLoaded", async () => {
+        if (window.i18n?.ready) await window.i18n.ready;
+        const t = (key, fallback) => (window.i18n ? window.i18n.t(key, fallback) : fallback);
+
         const RESERVED_USERNAMES = [
             "aaban", "admin", "ban", "fish", "guest",
             "support", "tyler", "angle", "staff",
@@ -344,6 +348,18 @@
         const bannerFileInput = document.getElementById("bannerFileInput");
         const bannerDropText = document.getElementById("bannerDropText");
 
+        function renderDropText(el, hasImage) {
+            if (hasImage) {
+                const loaded = t("settings.photo_loaded", "Photo loaded!");
+                const replace = t("settings.click_replace", "Click to replace");
+                el.innerHTML = `${loaded} <strong>${replace}</strong>`;
+            } else {
+                const drag = t("settings.drag_image", "Drag image or");
+                const upload = t("settings.click_upload", "click to upload");
+                el.innerHTML = `${drag} <strong>${upload}</strong>`;
+            }
+        }
+
         function renderUI() {
             const settings = getSettings();
 
@@ -359,13 +375,8 @@
                 }
             }
 
-            avatarDropText.innerHTML = settings.avatarData
-                ? "Photo loaded! <strong>Click to replace</strong>"
-                : "Drag image or <strong>click to upload</strong>";
-
-            bannerDropText.innerHTML = settings.bannerData
-                ? "Photo loaded! <strong>Click to replace</strong>"
-                : "Drag image or <strong>click to upload</strong>";
+            renderDropText(avatarDropText, !!settings.avatarData);
+            renderDropText(bannerDropText, !!settings.bannerData);
 
             document.querySelectorAll(".accent").forEach(button => {
                 button.classList.toggle(
@@ -500,7 +511,8 @@
         );
 
         resetBtn.addEventListener("click", () => {
-            if (!confirm("Reset all tyler.fun settings?")) return;
+            const confirmMsg = t("settings.reset_confirm", "Reset all tyler.fun settings?");
+            if (!confirm(confirmMsg)) return;
 
             resetSettings();
 
