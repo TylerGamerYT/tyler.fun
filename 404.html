@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>404 | tyler.fun</title>
+    <title data-i18n="404.title">404 | tyler.fun</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
     <style>
@@ -151,29 +151,30 @@
 
 <div class="container">
     <div class="error-num">404</div>
-    <div class="error-title">You got lost.</div>
-    <p class="error-sub">
+    <div class="error-title" data-i18n="404.heading">You got lost.</div>
+    <p class="error-sub" data-i18n="404.sub">
         Whatever you were looking for, it's not here. Maybe it never existed. Maybe it did and something went wrong. Either way - this page isn't it.
     </p>
 
     <div class="btn-row">
-        <a href="/" class="btn btn-primary">← Back to tyler.fun</a>
-        <a href="/changelog/" class="btn btn-ghost">Changelog</a>
+        <a href="/" class="btn btn-primary" data-i18n="nav.back">← Back to tyler.fun</a>
+        <a href="/changelog/" class="btn btn-ghost" data-i18n="nav.changelog">Changelog</a>
     </div>
 
     <div class="suggestions">
-        <div class="sug-label">Maybe try one of these</div>
+        <div class="sug-label" data-i18n="404.suggestions_label">Maybe try one of these</div>
         <div class="sug-grid">
-            <a href="games/roast-clicker/" class="sug-chip">🔥 Roast Clicker</a>
-            <a href="games/impossible-button/" class="sug-chip">🏃 Impossible Button</a>
-            <a href="games/word-scramble/" class="sug-chip">🔤 Word Scramble</a>
-            <a href="games/gravity-flip/"  class="sug-chip">🔄 Gravity Flip</a>
-            <a href="games/chair-simulator/" class="sug-chip">🪑 Chair Simulator</a>
-            <a href="games/dont-press/" class="sug-chip">🔴 Don't Press It</a>
+            <a href="/games/roast-clicker/" class="sug-chip">🔥 <span data-i18n="games.roast_clicker.title">Roast Clicker</span></a>
+            <a href="/games/impossible-button/" class="sug-chip">🏃 <span data-i18n="games.impossible_button.title">Impossible Button</span></a>
+            <a href="/games/word-scramble/" class="sug-chip">🔤 <span data-i18n="games.word_scramble.title">Word Scramble</span></a>
+            <a href="/games/gravity-flip/" class="sug-chip">🔄 <span data-i18n="games.gravity_flip.title">Gravity Flip</span></a>
+            <a href="/games/chair-simulator/" class="sug-chip">🪑 <span data-i18n="games.chair_simulator.title">Chair Simulator</span></a>
+            <a href="/games/dont-press/" class="sug-chip">🔴 <span data-i18n="games.dont_press.title">Don't Press It</span></a>
         </div>
     </div>
 </div>
 
 <script src="/assets/js/stars.js"></script>
+<script src="/assets/js/i18n.js"></script>
 </body>
 </html>
