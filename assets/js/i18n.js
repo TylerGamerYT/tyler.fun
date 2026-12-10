@@ -39,8 +39,6 @@
   root.dataset.locale = locale;
   root.lang = locale;
 
-  // Returns the translation for `key`, or `fallback` (the default-language
-  // text) when the key is missing or empty.
   function t(key, fallback = "") {
     const value = dictionary[key];
     return typeof value === "string" && value.trim() !== "" ? value : fallback;
@@ -90,12 +88,17 @@
       scope.querySelectorAll(`[${attribute}]`).forEach((element) => {
         const text = t(element.getAttribute(attribute));
 
-        // Missing translation: keep the existing default-language text.
         if (text) apply(element, text);
       });
     }
 
     rewriteLinks(scope);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", () => rewriteLinks(), { once: true });
+  } else {
+    rewriteLinks();
   }
 
   async function loadTranslations() {
@@ -113,7 +116,6 @@
       dictionary = await response.json();
       applyTranslations();
     } catch (error) {
-      // Fall back to the default language already in the markup.
       console.error("Translation error:", error);
     }
   }
