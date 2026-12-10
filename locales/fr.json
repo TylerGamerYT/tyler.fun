@@ -2,7 +2,7 @@
   "404.title": "404 | tyler.fun",
   "404.heading": "Tu t'es perdu.",
   "404.sub": "Quoi que tu cherches, ce n'est pas ici. Peut-être que ça n'a jamais existé. Peut-être que oui et que quelque chose a mal tourné. Dans tous les cas, ce n'est pas cette page.",
-  "404.suggestions_label": "Essaie plutôt l'un de ceux-là"
+  "404.suggestions_label": "Essaie plutôt l'un de ceux-là",
   "home.title": "Bienvenue sur tyler.fun",
   "nav.login": "Se connecter",
   "nav.signup": "Créer un compte",
@@ -38,7 +38,9 @@
   "home.no_results": "Aucun jeu ni utilisateur trouvé pour cette recherche.",
   "search.no_results": "Aucun jeu ou utilisateur trouvé pour cette recherche.",
   "socials.title": "Réseaux sociaux | tyler.fun",
-  "socials.avatar_alt": "Photo de profil de Tyler"
+  "socials.avatar_alt": "Photo de profil de Tyler",
+  "signup.login_link": "Se connecter",
+  "signup.email_placeholder": "vous@exemple.com",
   "home.users_label": "👤 Utilisateurs",
   "users.label": "👤 Utilisateurs",
   "users.role.user_profile": "Profil utilisateur",
@@ -204,5 +206,5 @@
   "verify.continue": "Continuer",
   "verify.invalid_link": "Ce lien de vérification est invalide.",
   "verify.success": "E-mail vérifié ! Votre badge E-mail vérifié est maintenant sur votre profil.",
-  "verify.request_new": "Vous pouvez demander un nouveau lien dans les Paramètres."
+  "verify.request_new": "Vous pouvez demander un nouveau lien dans les Paramètres.",
 }
