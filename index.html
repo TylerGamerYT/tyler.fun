@@ -13,26 +13,20 @@
 <body>
   <canvas id="particles"></canvas>
 
-  <div class="bg-glow"></div>
-  <a href="/changelog/" class="changelog-link">Changelog</a>
-  <a href="/settings/" class="settings-link">⚙ Settings</a>
-  <a href="/users/Guest/" class="profile-icon" title="You are browsing as Guest">
+<div class="bg-glow"></div>
+  <a href="/changelog/" class="changelog-link" data-i18n="nav.changelog">Changelog</a>
+  <a href="/settings/" class="settings-link" data-i18n="nav.settings">⚙ Settings</a>
+  <a href="/users/Guest/" class="profile-icon" title="You are browsing as Guest" data-i18n-title="nav.guest_title">
     <div class="profile-avatar">?</div>
     <span class="profile-name">@Guest</span>
-
   </a>
-
-
 
   <div class="container">
 
-
-
     <div class="badge">
       <span class="dot"></span>
-      Development Active
+      <span data-i18n="home.badge">Development Active</span>
     </div>
-
 
     <div class="logo-wrapper">
       <h1 class="animated-logo">
@@ -42,23 +36,22 @@
       </h1>
     </div>
 
-
     <p class="tagline">
-      A collection of interactive web experiments and creative projects,
-      inspired by <a href="https://neal.fun/" target="_blank">neal.fun</a>
-      and the work of <a href="https://en.wikipedia.org/wiki/Neal_Agarwal" target="_blank">Neal Agarwal</a>.
+      <span data-i18n="home.tagline_prefix">A collection of interactive web experiments and creative projects, inspired by</span>
+      <a href="https://neal.fun/" target="_blank">neal.fun</a>
+      <span data-i18n="home.tagline_and">and the work of</span>
+      <a href="https://en.wikipedia.org/wiki/Neal_Agarwal" target="_blank">Neal Agarwal</a>.
     </p>
 
-
     <div class="info-box">
-      <div class="label">Current Status</div>
-      <div class="value"><span>Coming Soon</span> (Summer 2026 / Early 2027)</div>
-      <div class="disclaimer">
+      <div class="label" data-i18n="home.status_label">Current Status</div>
+      <div class="value"><span data-i18n="home.coming_soon">Coming Soon</span> (Summer 2026 / Early 2027)</div>
+      <div class="disclaimer" data-i18n="home.disclaimer">
         To be honest, I'm not sure if this will ever be finished or if I'll
         actually commit to the project.
       </div>
     </div>
-
+  
     <!-- SEARCH -->
     <div class="search-wrap" id="searchWrap">
       <input
