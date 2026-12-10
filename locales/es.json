@@ -1,4 +1,8 @@
 {
+  "404.title": "404 | tyler.fun",
+  "404.heading": "Te perdiste.",
+  "404.sub": "Busques lo que busques, no está aquí. Tal vez nunca existió. Tal vez sí y algo salió mal. De cualquier forma, esta página no es.",
+  "404.suggestions_label": "Prueba con alguno de estos"
   "home.title": "Bienvenido a tyler.fun",
   "home.description": "¡Bienvenido a mi sitio web!",
   "nav.home": "Inicio",
